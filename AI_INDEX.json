@@ -1,0 +1,59 @@
+{
+  "schema": "wdc.tools.1",
+  "project": "WhiteDragonChan",
+  "edition": "B72",
+  "release": "B72",
+  "role": "WhiteDragonChan asset discovery, validation and offline tools",
+  "license": "MIT",
+  "license_scope": "MIT covers the independent tools and their documentation only.",
+  "author": "WhiteDragon",
+  "inputs": "ai/package.json",
+  "instructions": "AGENTS.md",
+  "usage": "USAGE.md",
+  "dependencies": {
+    "core": "Python 3.11+ standard library",
+    "scene": "Blender 5.2.6 LTS for render_part.py only"
+  },
+  "jobs": {
+    "validate": [
+      "python",
+      "-B",
+      "tools/check_package.py",
+      "WhiteDragonChan-B72-Blender.zip",
+      "--sha256",
+      "ed2bd4a2d56cea5905a9182cc39a4ff45f0ae8130fe87a29dfd2a55d6b6aee5e"
+    ],
+    "selftest": [
+      "python",
+      "-B",
+      "lib/test_motion.py",
+      "-v"
+    ],
+    "query": [
+      "blender",
+      "-b",
+      "--factory-startup",
+      "--offline-mode",
+      "--disable-autoexec",
+      "bundle/animation/WhiteDragonChan_Wink.blend",
+      "--python-exit-code",
+      "1",
+      "-P",
+      "tools/render_part.py",
+      "--",
+      "--part",
+      "1/4"
+    ]
+  },
+  "tools": [
+    "tools/check_package.py",
+    "tools/render_part.py",
+    "lib/motion.py"
+  ],
+  "network": false,
+  "asset_license": "CC-BY-NC-SA-4.0 for eligible 3D assets. See NOTICE.txt. Rendered previews and audio are outside the MIT grant.",
+  "repository": "https://github.com/l15109514775-ai/WhiteDragonChan-Community",
+  "offline_tools": true,
+  "showcase": "ai/showcase.json",
+  "checksums": "https://github.com/l15109514775-ai/WhiteDragonChan-Community/releases/download/B72/SHA256SUMS.txt"
+}

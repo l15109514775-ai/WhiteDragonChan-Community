@@ -1,0 +1,100 @@
+{
+  "schema": "wdc.package.1",
+  "file": "WhiteDragonChan-B72-Blender.zip",
+  "bytes": 471019193,
+  "sha256": "ed2bd4a2d56cea5905a9182cc39a4ff45f0ae8130fe87a29dfd2a55d6b6aee5e",
+  "url": "https://github.com/l15109514775-ai/WhiteDragonChan-Community/releases/download/B72/WhiteDragonChan-B72-Blender.zip",
+  "entries": 570,
+  "scene": {
+    "schema": "wdc.release.2",
+    "project": "WhiteDragonChan",
+    "phase": "01",
+    "release": "B72",
+    "public": true,
+    "distribution": "free public release",
+    "download_page": "https://github.com/l15109514775-ai/WhiteDragonChan-Community/releases",
+    "license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "scope": [
+      "editable 3D adaptation",
+      "included texture maps",
+      "included Blender project files and caches"
+    ],
+    "rights_limits": [
+      "noncommercial",
+      "attribution and change notices",
+      "share alike",
+      "third-party marks and original artwork excluded"
+    ],
+    "credits": {
+      "character": "ZipZipPipe",
+      "community": "lmy414",
+      "adaptation": "WhiteDragon",
+      "initial_ai_head": "Tripo Studio"
+    },
+    "source": "https://github.com/l15109514775-ai/WhiteDragonChan-Community",
+    "entrypoints": {
+      "animation": "animation/WhiteDragonChan_Wink.blend",
+      "static": "static/WhiteDragonChan_Selfie.blend",
+      "rights": "NOTICE.txt",
+      "readme": "README.md",
+      "terms": "LICENSES/CC-BY-NC-SA-4.0.txt",
+      "cache": "cache_index.json"
+    },
+    "coordinates": {
+      "unit": "m",
+      "up": "+Z",
+      "forward": "-Y",
+      "character_left": "+X"
+    },
+    "tested_blender": "5.2.6 LTS",
+    "requires_network": false,
+    "requires_script_execution": false,
+    "controls": {
+      "rig": "DOT_B_Rig62",
+      "hairstyle": "WDC.Appearance.Bun",
+      "head_ornament": "Spiral22.Button",
+      "diameter_mm": 56
+    },
+    "animation": {
+      "frames": [
+        1,
+        108
+      ],
+      "fps": 24,
+      "integer_frames": true,
+      "motion_blur": false,
+      "cameras": [
+        "Cam09.Wink72.Movie",
+        "Cam09.Wink72.Dress"
+      ]
+    },
+    "static": {
+      "frame": 1,
+      "camera": "Cam09.Peace72.selfie"
+    },
+    "dependencies": {
+      "animation": {
+        "files": 294,
+        "bytes": 177058440,
+        "packed_png": 22
+      },
+      "static": {
+        "files": 268,
+        "bytes": 8178884,
+        "packed_png": 22
+      }
+    },
+    "observations": [
+      "Sleeve embroidery contact near seam on frames 20-22 and 87-89",
+      "Flexible wrist correction",
+      "Existing non-manifold hair"
+    ],
+    "modifications": [
+      "Edited and rigged the 3D model in Blender",
+      "Added custom pose, gesture, caches and cameras",
+      "Soft fringe correction and centre button on the head ornament",
+      "Updated attribution and localized package references"
+    ]
+  }
+}

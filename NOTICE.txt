@@ -1,0 +1,26 @@
+WhiteDragonChan · Project DOT · B72
+三维改编与工程维护　WhiteDragon
+免费获取与来源核验　https://github.com/l15109514775-ai/WhiteDragonChan-Community
+公开发布版本　https://github.com/l15109514775-ai/WhiteDragonChan-Community/releases
+
+角色原设 © ZipZipPipe
+https://space.bilibili.com/4168597
+《龙娘三视图》 https://www.bilibili.com/opus/1238613841710940181
+
+社区补全 © 2026 lmy414 · ai-chan-sheets · 02 GPT娘（白龙娘·成年）
+https://github.com/lmy414/ai-chan-sheets/tree/bcf30a72ca3aa8feabaf7455ffd438ec06a9f4cb/设定图/02_GPT娘_白龙娘
+https://github.com/lmy414/ai-chan-sheets/blob/bcf30a72ca3aa8feabaf7455ffd438ec06a9f4cb/LICENSE
+补全工作采用 CC BY-NC-SA 4.0。上游保留原设与原图权利。
+
+适用范围
+本项目可编辑三维模型、配套贴图与本包工程文件按 CC BY-NC-SA 4.0 免费分享。
+仅限非商业使用。分享时请保留署名、来源和许可，标明修改并保留已有修改说明。分享改编作品时按照同一许可或该协议允许的兼容许可共享。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
+完整条款见包内 LICENSES/CC-BY-NC-SA-4.0.txt。本说明不增加限制。
+上述许可限于有权许可的部分，不将原始设定图、第三方标志、商标或其他项目纳入许可范围。
+本项目独立制作，未获 OpenAI、Tripo 或原设作者的官方背书。
+
+来源与变更
+以社区补全为参考，初始头部几何由 Tripo AI / Tripo Studio 生成。WhiteDragon 使用 Blender 和 AI 辅助重制面部、眼耳、发型与龙角，调整材质与明暗，新增身体、龙尾、翅膀、服装、饰品、表情、骨架、比耶手势、动作缓存及镜头。本次采用额前发片柔化版与带花芯的头饰，统一原设署名，整理工程相对路径。
+项目方免费提供本作品。收费转售页面不代表项目方。SHA-256 仅用于核对文件一致性，不能单独证明发布者身份。无远程停用、复制锁、回传或强制水印。

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+bundle/
+output/
+*.blend
+*.blend1
+*.pc2
+*.zip
+*.mp4
